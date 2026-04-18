@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Quadrum Fix for  quadrum 1.7.10 for fixing bugs in regrowth modpack tro be able to run other mods alongside",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "",
+		"updateUrl": "",
+		"authorList": ["sehes"],
+		"credits": "Original mod by dmillerw, patch by sehes",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [Quadrum],
+		"dependencies": [Quadrum],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}

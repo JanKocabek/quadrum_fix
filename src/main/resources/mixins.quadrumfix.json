@@ -1,0 +1,13 @@
+{
+  "package": "dmillerw.quadrum.mixin",
+  "required": true,
+  "refmap": "mixins.quadrumfix.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinQuadrum"
+  ],
+  "client": [],
+  "server": []
+}

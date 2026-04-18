@@ -14,7 +14,7 @@ public class MixinQuadrum {
 
     /**
      * @author sehes
-     * Fixes GSON version conflict in Regrowth by forcing Lenient mode.
+     *         Fixes GSON version conflict in Regrowth by forcing Lenient mode.
      */
     @Redirect(
         method = "<clinit>",

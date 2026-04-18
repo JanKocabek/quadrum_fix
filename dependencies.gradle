@@ -35,10 +35,12 @@
  */
 dependencies {
     //runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.7.69-GTNH:dev")
+    //need to add Quadrum in the libs folder
     devOnlyNonPublishable(rfg.deobf(project.files("libs/Quadrum-1.7.10-1.2.0.B13-universal.jar")))
-    devOnlyNonPublishable(rfg.deobf(project.files("libs/etfuturum-2.6.2.jar")))
+  //  devOnlyNonPublishable(rfg.deobf(project.files("libs/etfuturum-2.6.2.jar")))
 
 }
+//for forcing newer version of gson
 configurations.all {
     resolutionStrategy {
         // This forces every mod and the dev environment to use the newer GSON

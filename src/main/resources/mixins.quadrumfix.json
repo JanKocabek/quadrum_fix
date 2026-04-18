@@ -1,5 +1,5 @@
 {
-  "package": "dmillerw.quadrum.mixin",
+  "package": "sehes.quadrumfix.mixin",
   "required": true,
   "refmap": "mixins.quadrumfix.refmap.json",
   "target": "@env(DEFAULT)",

@@ -1,4 +1,4 @@
-package dmillerw.quadrum.mixin;
+package sehes.quadrumfix.mixin;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
